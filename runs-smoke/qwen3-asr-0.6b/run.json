@@ -1,0 +1,8 @@
+{
+  "role": "baseline",
+  "checkpoint": "Qwen/Qwen3-ASR-0.6B",
+  "revision": "5eb144179a02acc5e5ba31e748d22b0cf3e303b0",
+  "test_utterances": 2,
+  "runtime_seconds": 12.855,
+  "device": "cuda"
+}

@@ -1,0 +1,23 @@
+{
+  "seed": 220901564,
+  "source_pool": "Common Voice 21.0 Russian train split",
+  "splits": {
+    "train": {
+      "speakers": 120,
+      "utterances": 9902,
+      "seconds": 50504.388
+    },
+    "validation": {
+      "speakers": 26,
+      "utterances": 2202,
+      "seconds": 10916.826
+    },
+    "test": {
+      "speakers": 26,
+      "utterances": 1936,
+      "seconds": 10851.144
+    }
+  },
+  "total_seconds": 72272.358,
+  "selection_sha256": "a697e377fb8b2165b5f25795fa71f26a6a1808c7590a4c3f2f5da49183c0c295"
+}

@@ -1,0 +1,9 @@
+{
+  "role": "contribution",
+  "checkpoint": "openai/whisper-small + project3-russian\\models\\whisper-russian-lora",
+  "revision": "main",
+  "kind": "whisper",
+  "test_utterances": 1936,
+  "runtime_seconds": 93.259,
+  "device": "cuda"
+}

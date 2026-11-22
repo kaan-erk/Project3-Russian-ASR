@@ -1,0 +1,9 @@
+system,role,checkpoint,revision,test_utterances,reference_words,word_errors,wer_pct,reference_characters,character_errors,cer_pct
+canary-1b-v2,baseline,nvidia/canary-1b-v2,d455706339a6b32e1aa40f82c713a482a0c938e2,1936,18096,1341,7.41,114037,2381,2.09
+hubert-ctc,baseline,jonatasgrosman/exp_w2v2t_ru_hubert_s451,main,1936,18096,9717,53.7,114037,12278,10.77
+mfcc-gmm-hmm,baseline,locally-trained-mfcc-gmm-hmm,c93ee5fb4de6a1b6f9115a516b3c67b692a879ceba841d2d4e5c21f401fc93ba,1936,18096,18089,99.96,114037,107959,94.67
+parakeet-tdt-v3,baseline,nvidia/parakeet-tdt-0.6b-v3,541d1f99c6b0c3cd0b11a95167540bb8edefd82b,1936,18096,605,3.34,114037,915,0.8
+qwen3-asr-0.6b,baseline,Qwen/Qwen3-ASR-0.6B,5eb144179a02acc5e5ba31e748d22b0cf3e303b0,1936,18096,2227,12.31,114037,4323,3.79
+wav2vec2-ctc,baseline,jonatasgrosman/wav2vec2-large-xlsr-53-russian,main,1936,18096,1454,8.03,114037,2057,1.8
+whisper-russian-lora,contribution,openai/whisper-small + project3-russian\models\whisper-russian-lora,main,1936,18096,2727,15.07,114037,4959,4.35
+whisper-small,baseline,openai/whisper-small,main,1936,18096,2685,14.84,114037,4778,4.19

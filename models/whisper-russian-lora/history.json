@@ -1,0 +1,32 @@
+{
+  "base_checkpoint": "openai/whisper-small",
+  "training_utterances_available": 9902,
+  "training_utterances_consumed": 64,
+  "unique_training_utterances": 128,
+  "optimizer_steps": 16,
+  "batch_size": 4,
+  "lora_rank": 8,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "losses": [
+    9.3359375,
+    8.375,
+    7.30859375,
+    7.23828125,
+    7.671875,
+    7.328125,
+    7.53125,
+    6.79296875,
+    7.00390625,
+    5.9375,
+    6.19140625,
+    5.12890625,
+    5.63671875,
+    4.95703125,
+    5.41015625,
+    5.18359375
+  ],
+  "runtime_seconds": 3.848
+}

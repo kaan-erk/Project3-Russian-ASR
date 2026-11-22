@@ -1,0 +1,12 @@
+[
+  {"name":"mfcc-gmm-hmm","family":"classical","checkpoint":"trained locally","applicable":true},
+  {"name":"conformer-ctc","family":"ctc_encoder","checkpoint":"nvidia/stt_ru_conformer_ctc_large","applicable":true},
+  {"name":"espnet-attention","family":"attention_encoder_decoder","checkpoint":"espnet/russian_commonvoice_blstm","applicable":true},
+  {"name":"conformer-rnnt","family":"transducer","checkpoint":"nvidia/stt_ru_conformer_transducer_large","applicable":true},
+  {"name":"wav2vec2-ctc","family":"self_supervised_ctc","checkpoint":"jonatasgrosman/wav2vec2-large-xlsr-53-russian","applicable":true},
+  {"name":"hubert-ctc","family":"self_supervised_ctc","checkpoint":"jonatasgrosman/exp_w2v2t_ru_hubert_s451","applicable":true},
+  {"name":"whisper-small","family":"pretrained_asr","checkpoint":"openai/whisper-small","applicable":true},
+  {"name":"canary-1b-v2","family":"pretrained_asr","checkpoint":"nvidia/canary-1b-v2","applicable":true},
+  {"name":"parakeet-tdt-v3","family":"pretrained_asr","checkpoint":"nvidia/parakeet-tdt-0.6b-v3","applicable":true},
+  {"name":"qwen3-asr-0.6b","family":"pretrained_asr","checkpoint":"Qwen/Qwen3-ASR-0.6B","applicable":true}
+]

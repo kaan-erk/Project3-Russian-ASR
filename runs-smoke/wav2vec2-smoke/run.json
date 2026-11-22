@@ -1,0 +1,9 @@
+{
+  "role": "baseline",
+  "checkpoint": "jonatasgrosman/wav2vec2-large-xlsr-53-russian",
+  "revision": "main",
+  "kind": "ctc",
+  "test_utterances": 2,
+  "runtime_seconds": 0.397,
+  "device": "cuda"
+}

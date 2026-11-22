@@ -1,0 +1,8 @@
+{
+  "role": "baseline",
+  "checkpoint": "nvidia/parakeet-tdt-0.6b-v3",
+  "revision": "541d1f99c6b0c3cd0b11a95167540bb8edefd82b",
+  "test_utterances": 1936,
+  "runtime_seconds": 35.564,
+  "device": "cuda"
+}

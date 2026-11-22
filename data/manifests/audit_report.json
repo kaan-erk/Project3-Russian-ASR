@@ -1,0 +1,32 @@
+{
+  "audio_files_checked": 14040,
+  "audio_errors": [],
+  "splits": {
+    "train": {
+      "speakers": 120,
+      "utterances": 9902,
+      "actual_audio_seconds": 50580.393,
+      "actual_audio_hours": 14.0501
+    },
+    "validation": {
+      "speakers": 26,
+      "utterances": 2202,
+      "actual_audio_seconds": 10933.674,
+      "actual_audio_hours": 3.0371
+    },
+    "test": {
+      "speakers": 26,
+      "utterances": 1936,
+      "actual_audio_seconds": 10865.037,
+      "actual_audio_hours": 3.0181
+    }
+  },
+  "speaker_overlap": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "exact_test_sentences_in_train": 1,
+  "exact_validation_sentences_in_train": 1,
+  "total_actual_audio_hours": 20.1053
+}

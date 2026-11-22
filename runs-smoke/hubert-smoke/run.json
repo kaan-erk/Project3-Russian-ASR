@@ -1,0 +1,9 @@
+{
+  "role": "baseline",
+  "checkpoint": "jonatasgrosman/exp_w2v2t_ru_hubert_s451",
+  "revision": "main",
+  "kind": "ctc",
+  "test_utterances": 2,
+  "runtime_seconds": 0.325,
+  "device": "cuda"
+}
